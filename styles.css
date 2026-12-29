@@ -1,59 +1,59 @@
+
 h1 {
-  color: rgb(122, 180, 71);
-  font-size: 36px;
+    color: rgb(122, 180, 71);
+    font-size: 36px;
 }
- 
+
 body {
-  background-color: ivory;
-  font-family: Verdana, sans-serif;
+    background-color: ivory;
+    font-family: Verdana, sans-serif;
 }
- 
+
 header {
-  background-color: rgb(214, 237, 244);
+    background-color: rgb(214, 237, 244);
     padding: 20px;
     margin-bottom: 20px;
     border-bottom: 2px solid rgb(0, 94, 128);
 }
- 
+
 p {
-  color: rgb(0, 94, 128);
-  font-size: 18px;
-}
- 
-li {
-  font-size: 18px;
-  list-style-type: none;
-  display: flex;
- 
-}
-.menu {
-  list-style-type: none;
-  nav-left: auto;
-  padding: 20px;
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-  max-width: 100%;
+    color: rgb(0, 94, 128);
+    font-size: 18px;
 }
 
- 
-.intro {
-  color: rgb(99, 71, 6);
+li {
+    font-size: 18px;
+    list-style-type: none;
+    display: flex;
 }
-main{
+
+.menu {
+    list-style-type: none;
+    padding: 20px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    max-width: 100%;
+}
+
+.intro {
+    color: rgb(99, 71, 6);
+}
+
+main {
     border: 2px solid rgb(0, 94, 128);
     padding: 20px;
     margin: 10px;
-    
-    
 }
+
 footer {
-  background-color: rgb(214, 237, 244);
-  padding: 10px;
-  text-align: center;
-  border-top: 2px solid rgb(0, 94, 128);
+    background-color: rgb(214, 237, 244);
+    padding: 10px;
+    text-align: center;
+    border-top: 2px solid rgb(0, 94, 128);
 }
+
 .fit {
-  max-width: 100%;
-  height: auto;
+    max-width: 100%;
+    height: auto;
 }
